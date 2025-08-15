@@ -1,0 +1,9 @@
+Agentes de IA: un sistema que es capaz de tomar deciciones y adaptarse a un contexto determinado para un objetivo.
+
+Componentes principales de un agente de IA:
+
+- Cerebro -> LLM (Algoritmos que hay por detras de la IA)
+- Memoria -> Recordar las acciones a realizar (2 tipos, corto y largo plazo)
+- Conocimiento externo 
+- Herramientas (Otras aplicaciones)
+- Prompt (Instrucciones a realizar por la IA)

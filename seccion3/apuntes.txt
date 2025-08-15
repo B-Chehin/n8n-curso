@@ -1,0 +1,18 @@
+Utilizaremos Zapier
+
+Herramienta sencilla de IA
+
+- Buena herramienta para iniciar
+- Simplificarlo al maximo
+
+
+
+Glosario:
+Zap = Flujo de automatizacion
+Table = Base de datos, donde almacenaremos info para los agentes de IA
+Interface = Podemos crear por ejemplo formularios para despues pasar el contenido a la IA
+Chatbot = Agente IA que se encarga de interactuar con un usuario por un chat de texto
+Canvas = Flujos automatizados y encenarios de negocio
+Agentes = Combina las caracteristicas anteriores junto con algoritmos basados en IA
+App Connections = Ciertas conexciones con otras aplicaciones
+Templates - Plantillas = FLujos que zapier ya trae preconfigurados
